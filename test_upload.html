@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Upload Lab Report</h3>
+
+  <form action="index.php" method="POST" enctype="multipart/form-data">
+    <input type="hidden" name="service" value="diagnostics">
+    <input type="hidden" name="action" value="uploadLabReport">
+
+    <input type="file" name="lab_report" required>
+    <br><br>
+    <button type="submit">Upload</button>
+  </form>
+</body>
+</html>
